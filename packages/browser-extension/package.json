@@ -1,0 +1,18 @@
+{
+  "name": "@renderscope/browser-extension",
+  "version": "0.1.0",
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite build --watch"
+  },
+  "dependencies": {
+    "@renderscope/core-scan": "workspace:*",
+    "@renderscope/overlay-renderer": "workspace:*",
+    "@renderscope/devtools-ui": "workspace:*",
+    "@renderscope/framework-adapters": "workspace:*"
+  },
+  "devDependencies": {
+    "@crxjs/vite-plugin": "^2.0.0-beta.23",
+    "vite": "^5.2.0"
+  }
+}
